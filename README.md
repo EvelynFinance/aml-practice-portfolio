@@ -86,7 +86,7 @@ This analysis demonstrates my ability to evaluate emerging financial crime trend
 
 Practical AML/BSA portfolio featuring case analysis, financial crime research, SAR-style writing, and industry insights.
 
-- 👉 [Why I Pursue AML](01-why-aml.md)  
+- 👉 [Why Financial Crime Matters to Me](./01-why-financial-crime.md)  
 - 👉 [Learning Log](02-learning-log.md)  
 - 👉 [AML Case Practice](04-case-practice.md)  
 - 👉 [SAR Writing Practice](05-sar-practice.md)  
