@@ -22,8 +22,6 @@ My financial crime knowledge complements my broader interests in payment operati
 
 ## Connect
 
-San Antonio, TX
-
 [LinkedIn](https://www.linkedin.com/in/minxizhangevelynwork/)
 
 ## Portfolio Navigation
