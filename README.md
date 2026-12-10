@@ -1,24 +1,30 @@
-# Minxi Zhang (Evelyn)
+# Financial Crime Portfolio
 
-## Financial Crime Portfolio
+## About Me
 
-**Banking Operations | Financial Crime | Transaction Monitoring | Sanctions | AML/BSA | KYC/CDD**
+I'm Evelyn, a financial operations professional with over 14 years of experience in banking and financial services.
 
-Bringing 14 years of banking operations, transaction review, fraud indicator awareness, and risk control experience into financial crime, with a focus on AML/BSA, transaction monitoring, sanctions, and risk analysis.
+My banking experience includes transaction review, reconciliation, fraud indicator identification, financial controls, and operational risk management.
 
-San Antonio, TX | Open to relocation: Dallas, TX & Charlotte, NC | 🔗 [LinkedIn Profile](https://www.linkedin.com/in/minxizhangevelynwork/)
+This portfolio reflects my interest in financial crime prevention and my efforts to develop a deeper understanding of U.S. AML/BSA requirements, transaction monitoring, sanctions, and KYC/CDD.
 
-Applying structured financial crime case analysis and risk-based thinking to strengthen practical AML/BSA, sanctions, transaction monitoring, and KYC/CDD skills.
+## About This Portfolio
 
-This portfolio documents my self-directed learning and practical experience in financial crime analysis, with a focus on AML/BSA, sanctions, transaction monitoring, KYC/CDD, and risk-based investigations.
+I use financial crime case studies and industry research to practice identifying suspicious activity, evaluating risk indicators, and documenting investigative findings.
 
-📊 Portfolio includes original financial crime case analyses, financial crime news analysis, red flag identification, and SAR-style writing samples.
+The portfolio includes case analyses, financial crime news analysis, red flag identification, and SAR-style writing samples developed through self-directed learning.
 
-- 💼 Transitioning into AML/BSA  
-- 📊 14 years in banking operations  
-- ✍️ Developing practical AML investigation, transaction monitoring, and SAR writing skills  
+My financial crime knowledge complements my broader interests in payment operations, financial controls, and financial systems transformation.
 
-Focused on developing practical financial crime skills aligned with U.S. regulatory expectations (BSA, FinCEN guidance, and sanctions compliance).
+## Related Work
+
+[Digital Finance & Financial Systems Portfolio](https://github.com/EvelynFinance/digital-finance-financial-systems)
+
+## Connect
+
+San Antonio, TX
+
+[LinkedIn](https://www.linkedin.com/in/minxizhangevelynwork/)
 
 ## Portfolio Navigation
 
