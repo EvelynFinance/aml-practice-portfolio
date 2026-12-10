@@ -1,12 +1,11 @@
-01-why-financial-crime.md
-# Why financial crime
+# Why Financial Crime Matters to Me
 
-With 14 years of experience in banking and financial operations, I have developed strong skills in transaction review, data accuracy, and compliance.
+During my 14+ years in banking and financial operations, transaction accuracy, risk awareness, and financial controls were important parts of my work.
 
-I am pursuing a career in financial crime because it allows me to apply my analytical thinking and risk awareness to identify suspicious activity, support investigations, and help protect the integrity of the financial system.
+My experience reviewing transactions and identifying unusual activity led me to develop an interest in financial crime prevention. I wanted to better understand how financial institutions identify suspicious activity, assess risk, and protect the integrity of financial transactions.
 
-As I transition into the U.S. financial industry, I am actively building knowledge in AML/BSA, transaction monitoring, sanctions, and KYC/CDD through structured learning, case studies, and SAR-style writing practice.
+To strengthen my understanding of the U.S. financial industry, I have studied AML/BSA, transaction monitoring, sanctions, and KYC/CDD through industry research, case analysis, and SAR-style writing exercises.
 
-This portfolio demonstrates my commitment to developing practical financial crime skills, including transaction monitoring, red flag identification, risk assessment, sanctions awareness, and regulatory compliance.
+As my professional interests have expanded into payment operations, financial systems, and automation, I continue to see the value of financial crime knowledge. Improving operational efficiency is important, but so is maintaining effective controls and managing financial risk.
 
-My long-term goal is to become an AML/BSA Analyst and contribute to financial crime prevention in the U.S. banking system.
+My goal is to build on my banking experience by combining financial operations knowledge, risk awareness, and modern technology to help improve the accuracy, efficiency, and reliability of financial processes.
