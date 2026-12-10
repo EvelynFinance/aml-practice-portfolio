@@ -105,11 +105,11 @@ Practical AML/BSA portfolio featuring case analysis, financial crime research, S
 
 ## 🎯 My Goal
 
-With 14 years of experience in banking operations, I am transitioning into the U.S. AML/BSA field to apply my expertise in transaction review, compliance, and data analysis.
+My goal is to build on my banking experience and develop a broader understanding of financial operations, risk management, and modern financial systems.
 
-My focus is on identifying suspicious activity and supporting financial crime prevention through structured analysis and risk-based thinking.
+Through this portfolio, I explore how transaction monitoring, financial crime analysis, and risk-based controls contribute to the integrity of financial operations.
 
-Continuously expanding AML/BSA knowledge through case analysis, industry research, practical portfolio projects, and preparation for industry-recognized certifications.
+I see financial crime prevention and operational efficiency as complementary areas, particularly as financial institutions adopt new payment technologies and automated processes.
 
 ---
 
@@ -135,8 +135,10 @@ Actively updating with new AML case analyses, SAR-style writing exercises, indus
 
 ---
 
-📩 I welcome feedback and connections from AML, BSA, and financial crime compliance professionals.  
+This portfolio documents my independent study and case analysis in financial crime prevention, AML/BSA, transaction monitoring, and sanctions.
 
-📌 Open to AML/BSA Analyst opportunities (entry-level/junior roles)  
+I am also developing a complementary Digital Finance & Financial Systems Portfolio, where I explore payment operations, reconciliation, financial controls, and automation.
 
-📧 Email: evelynpoe.work@gmail.com
+I welcome professional connections and feedback from individuals working in financial operations, risk management, compliance, and financial technology.
+
+Connect with me on LinkedIn
