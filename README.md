@@ -26,8 +26,8 @@ My financial crime knowledge complements my broader interests in payment operati
 
 ## Portfolio Navigation
 
-### 📌 Why Financial Crime
-- [Why Financial Crime](./01-why-financial-crime.md)
+### 📌 Why Financial Crime Matters to Me
+- [Why Financial Crime Matters to Me](./01-why-financial-crime.md)
 
 ### 📚 Learning Log
 - [Learning Log](./02-learning-log.md)
