@@ -31,9 +31,7 @@ This activity may require further investigation due to unusual account behavior.
 
 ---
 
-# Featured Case Analysis
-
-### Featured Analysis: AI and Financial Crime Detection (2026)
+## Case 03 — AI and Financial Crime Detection (2026)
 
 ### Source
 
