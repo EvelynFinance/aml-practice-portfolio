@@ -9,7 +9,7 @@ My experience includes reviewing transactions, investigating discrepancies, iden
 
 Through my banking experience, I became interested in financial crime prevention and wanted to better understand how financial institutions identify unusual activity, investigate potential risks, and prevent financial crime.
 
-I'm currently expanding my knowledge of U.S. AML/BSA requirements, transaction monitoring, sanctions, and customer due diligence.
+I'm currently expanding my knowledge of U.S. BSA/AML requirements, transaction monitoring, sanctions, and customer due diligence.
 
 ## About This Portfolio
 
@@ -33,10 +33,15 @@ My focus is on identifying suspicious activity, evaluating risk indicators, and 
 
 ### Financial Crime Case Studies
 
-- [All Financial Crime Case Studies](./04-case-studies.md)
-- [AI, AML & Financial Crime Detection (2026)](./04-case-studies.md)
-- [Sanctions Evasion Risk Through Cryptoasset Exchanges (2026)](./04-case-studies.md)
-- [Crypto Mixing Services & Transaction Monitoring Risk (2026)](./04-case-studies.md)
+| Case | Topic |
+| --- | --- |
+| 01 | [Structuring Activity](./04-case-studies.md#case-1-structuring-activity) |
+| 02 | [Dormant Account Activity](./04-case-studies.md#case-2-dormant-account-activity) |
+| 03 | [AI and Financial Crime Detection (2026)](./04-case-studies.md#case-03--ai-and-financial-crime-detection-2026) |
+| 04 | [Sanctions Evasion Risk Through Cryptoasset Exchanges (2026)](./04-case-studies.md#case-4-sanctions-evasion-risk-through-cryptoasset-exchanges-2026) |
+| 05 | [Crypto Mixing Services and Transaction Monitoring Risk (2026)](./04-case-studies.md#case-5-crypto-mixing-services-and-transaction-monitoring-risk-2026) |
+
+[View All Case Studies](./04-case-studies.md)
 
 ### Investigation and SAR Writing
 
@@ -58,7 +63,7 @@ Key topics:
 - Risk evaluation from an AML perspective
 - Limitations and risks of AI
 
-[Read the Case Study](./04-case-studies.md)
+[Read the Case Study](./04-case-studies.md#case-03--ai-and-financial-crime-detection-2026)
 
 ## Areas of Study and Practice
 
@@ -84,7 +89,7 @@ I'm particularly interested in how financial systems and automation can improve 
 
 ## About the Research
 
-This portfolio documents my independent research, case analysis, and professional development.
+This portfolio documents my independent research, professional development, and analysis of publicly available information. It includes both hypothetical scenarios and research-based case studies.
 
 Investigation exercises and SAR-style writing samples are for educational purposes and do not represent actual regulatory filings.
 
