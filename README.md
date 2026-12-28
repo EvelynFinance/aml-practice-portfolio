@@ -5,19 +5,19 @@
 
 I'm Evelyn, a financial operations professional with over 14 years of experience in banking and financial services.
 
-My professional background includes transaction review, reconciliation, fraud indicator identification, financial controls, and operational risk management.
+My experience includes reviewing transactions, investigating discrepancies, identifying potential fraud indicators, maintaining financial controls, and managing operational risk.
 
-I became interested in financial crime prevention through my banking experience. I wanted to better understand how unusual transaction activity is identified, how potential risks are investigated, and how financial institutions manage those risks.
+Through my banking experience, I became interested in financial crime prevention and wanted to better understand how financial institutions identify unusual activity, investigate potential risks, and prevent financial crime.
 
-I'm also developing my knowledge of U.S. AML/BSA requirements, transaction monitoring, sanctions, and customer due diligence.
+I'm currently expanding my knowledge of U.S. AML/BSA requirements, transaction monitoring, sanctions, and customer due diligence.
 
 ## About This Portfolio
 
-I created this portfolio to build on my banking experience and develop a better understanding of financial crime prevention in the U.S. financial industry.
+I created this portfolio to build on my banking experience and better understand financial crime prevention in the U.S. financial industry.
 
-The portfolio includes independent research, financial crime case studies, regulatory analysis, and investigation and SAR-style writing exercises.
+The portfolio includes independent research, financial crime case studies, regulatory analysis, investigation exercises, and SAR-style writing samples.
 
-My focus is on understanding how suspicious activity is identified, evaluating risk indicators, and documenting findings in a clear and structured way.
+My focus is on identifying suspicious activity, evaluating risk indicators, and documenting findings clearly.
 
 ## Portfolio Navigation
 
@@ -33,6 +33,7 @@ My focus is on understanding how suspicious activity is identified, evaluating r
 
 ### Financial Crime Case Studies
 
+- [All Financial Crime Case Studies](./04-case-studies.md)
 - [AI, AML & Financial Crime Detection (2026)](./04-case-studies.md)
 - [Sanctions Evasion Risk Through Cryptoasset Exchanges (2026)](./04-case-studies.md)
 - [Crypto Mixing Services & Transaction Monitoring Risk (2026)](./04-case-studies.md)
@@ -54,7 +55,7 @@ Key topics:
 - AI-assisted fraud detection
 - Financial crime risks and red flags
 - Transaction monitoring
-- Risk evaluation from an AML analyst's perspective
+- Risk evaluation from an AML perspective
 - Limitations and risks of AI
 
 [Read the Case Study](./04-case-studies.md)
@@ -69,7 +70,7 @@ Key topics:
 - Enhanced Due Diligence (EDD)
 - OFAC and sanctions awareness
 - PEP and high-risk customer awareness
-- AML/BSA regulatory awareness
+- BSA/AML regulatory awareness
 - Investigative case analysis and documentation
 - SAR-style narrative writing
 
@@ -79,11 +80,13 @@ Key topics:
 
 My financial crime research complements my broader work in financial operations, data analysis, reconciliation, risk controls, and process improvement.
 
-I'm particularly interested in how technology and automation can improve operational efficiency while maintaining effective financial controls.
+I'm particularly interested in how financial systems and automation can improve everyday operations without compromising accuracy or financial controls.
 
-## Research and Disclaimer
+## About the Research
 
-This portfolio documents my independent learning, research, and case analysis. Investigation exercises and SAR-style writing samples are for educational purposes and do not represent actual regulatory filings.
+This portfolio documents my independent research, case analysis, and professional development.
+
+Investigation exercises and SAR-style writing samples are for educational purposes and do not represent actual regulatory filings.
 
 ## Connect
 
