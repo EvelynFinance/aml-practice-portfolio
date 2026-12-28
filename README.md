@@ -1,144 +1,90 @@
+
 # Financial Crime Portfolio
 
 ## About Me
 
 I'm Evelyn, a financial operations professional with over 14 years of experience in banking and financial services.
 
-My banking experience includes transaction review, reconciliation, fraud indicator identification, financial controls, and operational risk management.
+My professional background includes transaction review, reconciliation, fraud indicator identification, financial controls, and operational risk management.
 
-This portfolio reflects my interest in financial crime prevention and my efforts to develop a deeper understanding of U.S. AML/BSA requirements, transaction monitoring, sanctions, and KYC/CDD.
+I became interested in financial crime prevention through my banking experience. I wanted to better understand how unusual transaction activity is identified, how potential risks are investigated, and how financial institutions manage those risks.
+
+I'm also developing my knowledge of U.S. AML/BSA requirements, transaction monitoring, sanctions, and customer due diligence.
 
 ## About This Portfolio
 
-I use financial crime case studies and industry research to practice identifying suspicious activity, evaluating risk indicators, and documenting investigative findings.
+I created this portfolio to build on my banking experience and develop a better understanding of financial crime prevention in the U.S. financial industry.
 
-The portfolio includes case analyses, financial crime news analysis, red flag identification, and SAR-style writing samples developed through self-directed learning.
+The portfolio includes independent research, financial crime case studies, regulatory analysis, and investigation and SAR-style writing exercises.
 
-My financial crime knowledge complements my broader interests in payment operations, financial controls, and financial systems transformation.
-
-## Related Work
-
-[Digital Finance & Financial Systems Portfolio](https://github.com/EvelynFinance/digital-finance-financial-systems)
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/minxizhangevelynwork/)
+My focus is on understanding how suspicious activity is identified, evaluating risk indicators, and documenting findings in a clear and structured way.
 
 ## Portfolio Navigation
 
-### 📌 Why Financial Crime Matters to Me
+### Financial Crime Background
+
 - [Why Financial Crime Matters to Me](./01-why-financial-crime.md)
 
-### 📚 Learning Log
+### Learning and Research
+
 - [Learning Log](./02-learning-log.md)
-
-### 📈 Financial Crime News Analysis
 - [AML Regulatory Analysis: KYC/CDD Risk Review (2026)](./03-news-analysis.md)
+- [Learning Resources](./resources.md)
 
-### 🔎 Financial Crime Case Studies
+### Financial Crime Case Studies
+
 - [AI, AML & Financial Crime Detection (2026)](./04-case-studies.md)
 - [Sanctions Evasion Risk Through Cryptoasset Exchanges (2026)](./04-case-studies.md)
 - [Crypto Mixing Services & Transaction Monitoring Risk (2026)](./04-case-studies.md)
 
-### 📝 Financial Crime Investigation & SAR Writing
+### Investigation and SAR Writing
+
 - [Merchant Transaction Laundering Investigation](./05-investigation-and-sar-writing.md)
-
-## Core AML Skills
-
-- Transaction Monitoring
-- Suspicious Activity Detection
-- Financial Crime Risk Analysis
-- Fraud Indicator Identification
-- Know Your Customer (KYC)
-- Customer Due Diligence (CDD)
-- Enhanced Due Diligence (EDD) Awareness
-- Sanctions & OFAC Awareness
-- PEP & High-Risk Customer Awareness
-- AML/BSA Compliance Awareness
-- Regulatory Reporting Support
-- Investigations & Documentation
-- Excel Data Analysis
-- Risk-Based Decision Making
 
 ## Featured Industry Analysis
 
 ### AI and Financial Crime Detection (2026)
 
-Analysis of how Artificial Intelligence (AI) is transforming financial crime detection, transaction monitoring, fraud prevention, and AML compliance. This featured case explores emerging risks such as synthetic identity fraud, deepfake scams, account takeover fraud, and the growing role of AI in financial institutions.
+This case study looks at how artificial intelligence is being used in financial crime detection, fraud prevention, and transaction monitoring.
 
-**Key Topics Covered:**
+It also explores emerging risks, including synthetic identity fraud, deepfake scams, and account takeover fraud, as well as the limitations of AI in financial crime investigations.
 
-* AI-assisted fraud detection
-* Financial crime risks and red flags
-* AML analyst perspective
-* AI applications in transaction monitoring
-* Limitations and risks of AI
-* Key industry takeaways
+Key topics:
 
-📄 Featured Project: [AI and Financial Crime Detection (2026)](04-case-practice.md)
+- AI-assisted fraud detection
+- Financial crime risks and red flags
+- Transaction monitoring
+- Risk evaluation from an AML analyst's perspective
+- Limitations and risks of AI
 
-This analysis demonstrates my ability to evaluate emerging financial crime trends, identify AML risks, and apply structured risk-based thinking to real-world compliance challenges.
+[Read the Case Study](./04-case-studies.md)
 
-
----
-
-## 🚀 Explore My Work
-
-Practical AML/BSA portfolio featuring case analysis, financial crime research, SAR-style writing, and industry insights.
-
-- 👉 [Why Financial Crime Matters to Me](./01-why-financial-crime.md)  
-- 👉 [Learning Log](02-learning-log.md)  
-- 👉 [AML Case Practice](04-case-practice.md)  
-- 👉 [SAR Writing Practice](05-sar-practice.md)  
-- 👉 [AML News Analysis](03-news-analysis.md)  
-
----
-
-## 📌 What This Portfolio Covers
-
-- AML/BSA compliance concepts
-- KYC (Know Your Customer) awareness
-- Customer Due Diligence (CDD)
-- Financial crime risk analysis and red flag identification
-- Transaction monitoring and suspicious activity identification
----
-
-## 🎯 My Goal
-
-My goal is to build on my banking experience and develop a broader understanding of financial operations, risk management, and modern financial systems.
-
-Through this portfolio, I explore how transaction monitoring, financial crime analysis, and risk-based controls contribute to the integrity of financial operations.
-
-I see financial crime prevention and operational efficiency as complementary areas, particularly as financial institutions adopt new payment technologies and automated processes.
-
----
-
-## 💡 Key Skills Developed
+## Areas of Study and Practice
 
 - Transaction monitoring and pattern analysis
-- KYC (Know Your Customer) awareness
+- Suspicious activity and red flag identification
+- Financial crime risk analysis
+- Know Your Customer (KYC)
 - Customer Due Diligence (CDD)
-- OFAC & sanctions screening awareness
-- PEP & high-risk customer awareness
-- Red flag identification and risk evaluation
-- AML risk assessment and investigative case analysis
+- Enhanced Due Diligence (EDD)
+- OFAC and sanctions awareness
+- PEP and high-risk customer awareness
+- AML/BSA regulatory awareness
+- Investigative case analysis and documentation
 - SAR-style narrative writing
-- Regulatory awareness (BSA, AML, FinCEN guidance)
 
----
+## Related Work
 
-## 🚀 Status
+[Financial & Business Operations Portfolio](https://github.com/EvelynFinance/digital-finance-financial-systems)
 
-Actively updating with new AML case analyses, SAR-style writing exercises, industry research, and learning progress.
+My financial crime research complements my broader work in financial operations, data analysis, reconciliation, risk controls, and process improvement.
 
-**Regularly updated with AML case analyses, industry research, and learning projects**
+I'm particularly interested in how technology and automation can improve operational efficiency while maintaining effective financial controls.
 
----
+## Research and Disclaimer
 
-This portfolio documents my independent study and case analysis in financial crime prevention, AML/BSA, transaction monitoring, and sanctions.
+This portfolio documents my independent learning, research, and case analysis. Investigation exercises and SAR-style writing samples are for educational purposes and do not represent actual regulatory filings.
 
-I am also developing a complementary Digital Finance & Financial Systems Portfolio, where I explore payment operations, reconciliation, financial controls, and automation.
+## Connect
 
-I welcome professional connections and feedback from individuals working in financial operations, risk management, compliance, and financial technology.
-
-Connect with me on LinkedIn
+[LinkedIn](https://www.linkedin.com/in/minxizhangevelynwork/)
