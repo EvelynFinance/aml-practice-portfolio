@@ -1,11 +1,12 @@
+
 # Why Financial Crime Matters to Me
 
-During my 14+ years in banking and financial operations, transaction accuracy, risk awareness, and financial controls were important parts of my work.
+During my 14+ years in banking and financial operations, reviewing transactions, investigating discrepancies, and maintaining financial controls were important parts of my work.
 
-My experience reviewing transactions and identifying unusual activity led me to develop an interest in financial crime prevention. I wanted to better understand how financial institutions identify suspicious activity, assess risk, and protect the integrity of financial transactions.
+That experience made me curious about why unusual transactions occur, what they might indicate, and how financial institutions identify and manage potential risks.
 
-To strengthen my understanding of the U.S. financial industry, I have studied AML/BSA, transaction monitoring, sanctions, and KYC/CDD through industry research, case analysis, and SAR-style writing exercises.
+Since moving to the U.S., I've been learning more about AML/BSA requirements, transaction monitoring, sanctions, and customer due diligence through independent research, case studies, and SAR-style writing exercises.
 
-As my professional interests have expanded into payment operations, financial systems, and automation, I continue to see the value of financial crime knowledge. Improving operational efficiency is important, but so is maintaining effective controls and managing financial risk.
+I'm also interested in how financial systems, data analysis, and automation can improve everyday operations. From my experience, making a process faster is important, but making sure it remains accurate and well-controlled is just as important.
 
-My goal is to build on my banking experience by combining financial operations knowledge, risk awareness, and modern technology to help improve the accuracy, efficiency, and reliability of financial processes.
+For me, financial crime prevention is a natural extension of my banking background. It helps me look at financial operations from a different perspective and better understand the risks behind the transactions.
